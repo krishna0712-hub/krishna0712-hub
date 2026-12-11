@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./assets/krishnaprasath-profile.png" width="100%" alt="Krishnaprasath — Developer Profile">
-</p>
-
-<p align="center">
   <strong>KRISHNAPRASATH.P</strong><br>
   <sub>UI/UX DESIGN • FRONTEND DEVELOPMENT • SOFTWARE DEVELOPMENT • PYTHON</sub>
 </p>
@@ -24,14 +20,14 @@ My main direction is **Frontend + UI/UX + Software Development**, while Python a
 
 ~~~text
 ┌──────────────────────────────────────────────────────────────┐
-│  DESIGN → BUILD → TEST → IMPROVE → SHIP                     │
+│  DESIGN → BUILD → TEST → IMPROVE → SHIP                      │
 │                                                              │
-│  UI/UX              FRONTEND              SOFTWARE            │
-│  ─────              ────────              ────────            │
-│  Figma              HTML / CSS            Python              │
-│  Wireframes         JavaScript            Java                │
-│  Prototypes         Responsive UI         Git / GitHub         │
-│  User Flow          Interactive Web       Problem Solving      │
+│  UI/UX              FRONTEND              SOFTWARE           │
+│  ─────              ────────              ────────           │
+│  Figma              HTML / CSS            Python             │
+│  Wireframes         JavaScript            Java               │
+│  Prototypes         Responsive UI         Git / GitHub       │
+│  User Flow          Interactive Web       Problem Solving    │
 └──────────────────────────────────────────────────────────────┘
 ~~~
 
@@ -126,89 +122,12 @@ A student-focused platform designed around sharing study materials, announcement
 
 ---
 
-## 🌾 FarmGenie AI
-
-A final-year project concept focused on an **AI-powered assistant for farmers**.
-
-The system is designed around a coordinator that can connect different specialist agents such as:
-
-~~~text
-                    FARMER QUERY
-                         │
-                         ▼
-                ┌─────────────────┐
-                │ COORDINATOR AI  │
-                └────────┬────────┘
-                         │
-       ┌─────────┬───────┼───────┬─────────┐
-       ▼         ▼       ▼       ▼         ▼
-    WEATHER   CROP   IRRIGATION  FERT.   MARKET
-       │         │       │       │         │
-       └─────────┴───────┴───────┴─────────┘
-                         │
-                         ▼
-                 FARMER-FRIENDLY
-                      ADVICE
-~~~
-
-**Exploring:** Python • Agentic AI • RAG • LangGraph • Local LLMs
-
----
-
-## 💡 More Projects
-
-I'm continuously building smaller projects to improve my frontend, programming, UI/UX and problem-solving skills.
-
-~~~text
-01  Portfolio / Personal Branding
-02  Campus Connect
-03  FarmGenie AI
-04  Frontend UI Experiments
-05  Python & Java Practice
-06  AI / Data Science Experiments
-~~~
-
----
-
-# 🎨 My Design + Development Process
-
-~~~text
-      IDEA
-       │
-       ▼
-  ┌───────────┐
-  │ Understand │
-  │ the problem│
-  └─────┬─────┘
-        ▼
-  ┌───────────┐
-  │   Design  │  ← UI / UX / User Flow
-  └─────┬─────┘
-        ▼
-  ┌───────────┐
-  │   Build   │  ← HTML / CSS / JS / Python
-  └─────┬─────┘
-        ▼
-  ┌───────────┐
-  │   Test    │  ← Responsive / Usability
-  └─────┬─────┘
-        ▼
-  ┌───────────┐
-  │  Improve  │
-  └─────┬─────┘
-        ▼
-      SHIP 🚀
-~~~
-
----
-
 # 📚 Currently Learning
 
 - Advanced Frontend Development
 - Modern UI/UX Design
-- JavaScript
 - Python Development
-- Java & Problem Solving
+- Problem Solving
 - Git & GitHub
 - AI / Data Science
 - Building practical real-world applications
@@ -238,30 +157,6 @@ CAREER         → Become a job-ready developer
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=krishna0712-hub&hide_border=true&theme=tokyonight" width="70%">
 </p>
-
----
-
-# 🐍 Contribution Journey
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/krishna0712-hub/krishna0712-hub/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" width="90%">
-</p>
-
----
-
-# 🧩 Developer Mindset
-
-~~~text
-I don't want to build projects only for a resume.
-
-I want to understand:
-
-    WHY  → Does this solve a real problem?
-    HOW  → Can I build it clearly?
-    UX   → Is it simple for the user?
-    CODE → Is it maintainable?
-    NEXT → What can I improve?
-~~~
 
 ---
 
